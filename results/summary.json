@@ -1,0 +1,609 @@
+{
+  "contexts": 240,
+  "methods": {
+    "source-fallback": {
+      "certified": 240,
+      "primary_starved": 168,
+      "primary_recurrent": 72,
+      "uncertified": 0
+    },
+    "capped-round-robin": {
+      "certified": 240,
+      "primary_starved": 0,
+      "primary_recurrent": 240,
+      "uncertified": 0
+    },
+    "primary-aging": {
+      "certified": 240,
+      "primary_starved": 0,
+      "primary_recurrent": 240,
+      "uncertified": 0
+    }
+  },
+  "aging_vs_RR_share_error": {
+    "paired": 240,
+    "lower": 166,
+    "tied": 74,
+    "higher": 0,
+    "mean_aging_minus_RR": [
+      -66187,
+      524160
+    ]
+  },
+  "strata": {
+    "waits": {
+      "[2]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 32,
+            "primary_recurrent": 8,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 8,
+          "tied": 32,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -1,
+            30
+          ]
+        }
+      },
+      "[2, 4]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 32,
+            "primary_recurrent": 8,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 40,
+          "tied": 0,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -82,
+            525
+          ]
+        }
+      },
+      "[2, 4, 8]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 32,
+            "primary_recurrent": 8,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 40,
+          "tied": 0,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -357,
+            1600
+          ]
+        }
+      },
+      "[3]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 24,
+            "primary_recurrent": 16,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 6,
+          "tied": 34,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -1,
+            40
+          ]
+        }
+      },
+      "[3, 6]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 24,
+            "primary_recurrent": 16,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 32,
+          "tied": 8,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -209,
+            1680
+          ]
+        }
+      },
+      "[3, 6, 12]": {
+        "contexts": 40,
+        "methods": {
+          "source-fallback": {
+            "certified": 40,
+            "primary_starved": 24,
+            "primary_recurrent": 16,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 40,
+            "primary_starved": 0,
+            "primary_recurrent": 40,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 40,
+          "lower": 40,
+          "tied": 0,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -8543,
+            43680
+          ]
+        }
+      }
+    },
+    "slice": {
+      "1": {
+        "contexts": 48,
+        "methods": {
+          "source-fallback": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 48,
+          "lower": 24,
+          "tied": 24,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -4187,
+            74880
+          ]
+        }
+      },
+      "2": {
+        "contexts": 48,
+        "methods": {
+          "source-fallback": {
+            "certified": 48,
+            "primary_starved": 24,
+            "primary_recurrent": 24,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 48,
+          "lower": 34,
+          "tied": 14,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -127,
+            960
+          ]
+        }
+      },
+      "4": {
+        "contexts": 48,
+        "methods": {
+          "source-fallback": {
+            "certified": 48,
+            "primary_starved": 48,
+            "primary_recurrent": 0,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 48,
+          "lower": 36,
+          "tied": 12,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -1489,
+            10080
+          ]
+        }
+      },
+      "8": {
+        "contexts": 48,
+        "methods": {
+          "source-fallback": {
+            "certified": 48,
+            "primary_starved": 48,
+            "primary_recurrent": 0,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 48,
+          "lower": 36,
+          "tied": 12,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -1489,
+            10080
+          ]
+        }
+      },
+      "16": {
+        "contexts": 48,
+        "methods": {
+          "source-fallback": {
+            "certified": 48,
+            "primary_starved": 48,
+            "primary_recurrent": 0,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 48,
+            "primary_starved": 0,
+            "primary_recurrent": 48,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 48,
+          "lower": 36,
+          "tied": 12,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -1489,
+            10080
+          ]
+        }
+      }
+    },
+    "initial": {
+      "cold": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 83,
+          "tied": 37,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -99781,
+            786240
+          ]
+        }
+      },
+      "ready": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 83,
+          "tied": 37,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -4939,
+            39312
+          ]
+        }
+      }
+    },
+    "tie": {
+      "low": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 76,
+          "tied": 44,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -147859,
+            1310400
+          ]
+        }
+      },
+      "high": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 90,
+          "tied": 30,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -45769,
+            327600
+          ]
+        }
+      }
+    },
+    "primary_multiplier": {
+      "1": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 76,
+          "tied": 44,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -119419,
+            982800
+          ]
+        }
+      },
+      "2": {
+        "contexts": 120,
+        "methods": {
+          "source-fallback": {
+            "certified": 120,
+            "primary_starved": 84,
+            "primary_recurrent": 36,
+            "uncertified": 0
+          },
+          "capped-round-robin": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          },
+          "primary-aging": {
+            "certified": 120,
+            "primary_starved": 0,
+            "primary_recurrent": 120,
+            "uncertified": 0
+          }
+        },
+        "aging_vs_RR_share_error": {
+          "paired": 120,
+          "lower": 90,
+          "tied": 30,
+          "higher": 0,
+          "mean_aging_minus_RR": [
+            -515129,
+            3931200
+          ]
+        }
+      }
+    }
+  },
+  "source_primary_starved_with_s_above_max_wait": 96,
+  "saved_transitions": 5847,
+  "study_sha256": "8d4ac288231e2e9994cbc056b638d1e66d5c0d895b754ca01607272b260991f4"
+}
