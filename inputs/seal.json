@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-08T10:33:29.481800+00:00",
+  "stage": "before_any_cohort_simulation",
+  "contexts": 240,
+  "protocol_sha256": "9d89dba67b96a88780a8f6db0c049e9d1a4d329a54f4ab8954b656d3df0243e0",
+  "cohort_sha256": "13c000a0828d1a9e83032a6a4e816537c13b6d1762039f88ad0980fabe2059e9",
+  "paper_sha256": "9a9fcf34ede64be4e1df443b5bde2b8c1f8c1db731c999328a5a9f9f40c43c50",
+  "source_implementation": "empty official repository; independent discrete-model implementation"
+}
