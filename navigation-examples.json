@@ -1,0 +1,22 @@
+{
+  "default": 9,
+  "selection": "post_hoc_navigation_only",
+  "examples": [
+    {
+      "id": 9,
+      "reason": "first missing-primary source cycle"
+    },
+    {
+      "id": 85,
+      "reason": "published Table3 settings"
+    },
+    {
+      "id": 89,
+      "reason": "largest aging/RR share-error improvement"
+    },
+    {
+      "id": 1,
+      "reason": "source primary recurrence"
+    }
+  ]
+}
