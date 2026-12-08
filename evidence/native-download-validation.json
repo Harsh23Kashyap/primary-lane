@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "all_website_contexts": 240,
+  "shards": 24,
+  "native_json_context": 9,
+  "method": "source-fallback",
+  "dispatch": 2,
+  "queue": 1,
+  "complete_saved_context_result_and_selection_match": true,
+  "all_source_and_shard_identifiers_match": true,
+  "sha256": "133e438205e1e89947156837e21b49db9d1825718172bc52dd7da4bfce0093f3",
+  "filtered_csv_rows": 74,
+  "filtered_csv_columns": 8
+}

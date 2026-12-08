@@ -1,0 +1,26 @@
+{
+  "pairs": [
+    {
+      "foreground": "#182f42",
+      "background": "#f5f6f4",
+      "ratio": 12.70976979734903
+    },
+    {
+      "foreground": "#4c6574",
+      "background": "#f5f6f4",
+      "ratio": 5.662479691813622
+    },
+    {
+      "foreground": "#ae3729",
+      "background": "#ffffff",
+      "ratio": 6.2162756800043555
+    },
+    {
+      "foreground": "#205e8a",
+      "background": "#ffffff",
+      "ratio": 6.931854566823952
+    }
+  ],
+  "minimum": 5.662479691813622,
+  "scope": "Authored palette only; SVG and clipped-table incompletes retained"
+}

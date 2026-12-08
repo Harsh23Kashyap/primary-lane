@@ -1,0 +1,74 @@
+{
+  "paper": "No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling",
+  "version": "arXiv2510.08479v3",
+  "version_date": "2026-10-26",
+  "conference": "EuroSys2027 future proceedings metadata",
+  "pdf_url": "https://arxiv.org/pdf/2510.08479v3",
+  "sha256": "9a9fcf34ede64be4e1df443b5bde2b8c1f8c1db731c999328a5a9f9f40c43c50",
+  "pages": 17,
+  "text_lines": 1036,
+  "full_text_read": true,
+  "line_ranges": [
+    [
+      1,
+      240
+    ],
+    [
+      241,
+      480
+    ],
+    [
+      481,
+      720
+    ],
+    [
+      721,
+      960
+    ],
+    [
+      961,
+      1036
+    ]
+  ],
+  "rendered_pages_inspected": 17,
+  "additional_full_size_pages": [
+    6,
+    7
+  ],
+  "figures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tables": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "equations": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "appendices": [],
+  "repository_empty": true,
+  "repository_commits_status": 409,
+  "upstream_code_executed": false,
+  "kernel_or_learned_model_executed": false,
+  "external_data_acquired": false,
+  "stale_v2_extractor_reconciled_with_live_v3": true
+}

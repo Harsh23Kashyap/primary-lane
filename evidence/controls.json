@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "analytic_groups": [
+    "published Table3 twelve dispatches",
+    "one always-eligible non-primary excludes primary",
+    "all-eligible round-robin and wrap gap",
+    "aging primary recurrence in all-eligible fixture",
+    "cold gated primary fallback",
+    "exact rational hungry tie",
+    "decision-relevant state projection"
+  ],
+  "table3_choices": [
+    2,
+    3,
+    4,
+    2,
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    3,
+    4
+  ],
+  "invalid_contexts": [
+    {
+      "field": "id",
+      "value": 0
+    },
+    {
+      "field": "id",
+      "value": true
+    },
+    {
+      "field": "waits",
+      "value": [
+        true
+      ]
+    },
+    {
+      "field": "waits",
+      "value": [
+        4,
+        2
+      ]
+    },
+    {
+      "field": "waits",
+      "value": [
+        1
+      ]
+    },
+    {
+      "field": "slice",
+      "value": 0
+    },
+    {
+      "field": "slice",
+      "value": true
+    },
+    {
+      "field": "slice",
+      "value": 2.0
+    },
+    {
+      "field": "initial",
+      "value": "warm"
+    },
+    {
+      "field": "tie",
+      "value": "random"
+    },
+    {
+      "field": "primary_multiplier",
+      "value": false
+    },
+    {
+      "field": "primary_multiplier",
+      "value": 3
+    },
+    {
+      "field": "budget",
+      "value": true
+    },
+    {
+      "field": "budget",
+      "value": 65535
+    }
+  ],
+  "coherent_mutations_rejected": [
+    "dispatch",
+    "age",
+    "eligibility",
+    "score",
+    "cycle",
+    "share",
+    "gap",
+    "aggregate"
+  ],
+  "mutated_study_hashes_refreshed": true,
+  "originals_preserved": true,
+  "seconds": 0.6474665420100791
+}

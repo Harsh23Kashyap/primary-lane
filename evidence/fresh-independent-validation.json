@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "contexts": 240,
+  "certified_cycles": 720,
+  "transitions": 5847,
+  "exact_score_fields": 8317,
+  "complete_cycle_replays": true,
+  "all_waiting_gates_summaries_strata_and_omitted_primary_state_checks": true,
+  "seconds": 0.038710332999471575,
+  "scope": "Independent integer cross-product decisions and deterministic recurrence certificates for fixed backlogged queues; no kernel/learned-policy claim"
+}

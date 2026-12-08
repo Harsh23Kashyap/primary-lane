@@ -1,0 +1,15 @@
+# Source and reading ledger
+
+Jinsong Mao, Benjamin E. Ujcich and Shiqing Ma, No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling. Selected version: arXiv 2510.08479v3, October 26, 2026. https://arxiv.org/abs/2510.08479v3 and https://arxiv.org/pdf/2510.08479v3 . DOI 10.1145/3842654.3848541. The PDF lists EuroSys 2027 proceedings metadata; this future conference has not yet occurred. PDF: 1,736,446 bytes, SHA256 9a9fcf34ede64be4e1df443b5bde2b8c1f8c1db731c999328a5a9f9f40c43c50.
+
+All 17 pages and 1,036 extracted text lines were read to EOF, including Sections 1–7, Figures 1–6, Tables 1–7, Equations 1–10, limitations, acknowledgments and references. The selected PDF has no appendices. All page renders inspected; pages 6 and 7 additionally reviewed full-size for queue equations and Table 3. A text-extraction font warning was retained; critical notation/table values were visually cross-checked.
+
+Version reconciliation: the connected extraction initially returned the 2025 v2 title Rethinking Provenance Completeness with a Learning-Based Linux Scheduler and Aegis. Live arXiv metadata shows the v3 title and date, while its abstract metadata still uses Aegis. The actual selected v3 PDF names Venus and governs this experiment. Older extraction is private provenance, not the source of current claims.
+
+Official implementation link: https://github.com/4ar0nma0/Venus . Direct metadata reported size 0 and no license; the commits endpoint returned HTTP 409, Git Repository is empty. No author code commit, license, README, weights, training pipeline or dataset was available to pin, review or execute. This is an independent discrete-model implementation of the stated queue rule, not native code or learned-scheduler reproduction.
+
+Model choices are explicit: elapsed ≥ wait follows Eq 2/Table 3 despite strict wording in surrounding prose; selected age resets at dispatch then every age advances by the slice; two exact tie rules are enumerated. Table 3's twelve choices are independently replayed. The paper's non-starvation discussion explicitly concerns non-primary queues, and its empirical learned placement is distinct from our fixed backlogged assignments. Source claims about observed event loss, runtime and IPC latency are not local results.
+
+Official identity: https://www.cics.umass.edu/about/directory/shiqing-ma and https://people.cs.umass.edu/~shiqingma/ . Full official profile and homepage read; direct HTML acquired December 8, 2026. Both current headings identify Associate Professor; the directory biography retains stale Assistant Professor wording. Public professional aliases shiqingma@cs.umass.edu and shiqingma@umass.edu refer to the same person. No MS opening, funding or author endorsement inferred. No complete external publication catalogue read.
+
+No real host traces, content identifiers, external participant data, kernel deployment, learned-model inference or attack workload acquired/executed. Acquired PDF, complete webpages and private contact records are excluded from redistribution. The reading coverage record and frozen protocol retain precise scope.
